@@ -2,10 +2,10 @@
   "name": "node",
   "version": "1.0.0",
   "description": "node",
-  "main": "scr/worker.js",
+  "main": "src/worker.js",
   "private": false,
   "scripts": {
-    "start": "node worker.js"
+    "start": "node src/worker.js"
   },
   "dependencies": {
     "ws": "^8.17.0",

@@ -5,7 +5,7 @@
   "main": "scr/worker.js",
   "private": false,
   "scripts": {
-    "start": "node scr/worker.js"
+    "start": "node worker.js"
   },
   "dependencies": {
     "ws": "^8.17.0",
